@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Przewóz osób niepełnosprawnych na wózkach - Warszawa i okolice | Klaribus</title>
+<meta name="description" content="Przewóz osób na wózkach inwalidzkich i osób chorych w Warszawie i okolicach od 2000 roku. Busy z najazdem i windą, miejsca na 2 wózki, pomoc przy schodach. Tel. 535 39 39 39.">
+<link rel="canonical" href="https://klaribus.pl/">
+<meta property="og:title" content="Klaribus - przewóz osób na wózkach inwalidzkich, Warszawa">
+<meta property="og:description" content="Busy z najazdem i windą, pomoc przy schodach, grupy do 18 osób. Tel. 535 39 39 39.">
+<meta property="og:image" content="https://klaribus.pl/img/hero-1024.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/manrope-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" media="(max-width: 760px)" imagesrcset="img/hero-m-480.webp 480w, img/hero-m-720.webp 720w, img/hero-m-1000.webp 1000w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width: 761px)" imagesrcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2400.webp 2400w" imagesizes="100vw" fetchpriority="high">
+<style>@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00A9,U+00AB,U+00B0,U+00B2,U+00B7,U+00BB,U+00D3,U+00D7,U+00F3,U+2013-2014,U+2018-2019,U+201C-201E,U+2022,U+2026,U+20AC}
+@font-face{font-family:"Manrope";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/manrope-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--n:#25255B;--nd:#1C1C48;--ndd:#14143A;--r:#D42127;--rd:#B0161C;--ink:#17173A;--mut:#4D4F66;--line:#D9DBE6;--gray:#F1F2F7;--w:#fff;--head:68px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head)}
+body{margin:0;font:400 18px/1.6 Manrope,Arial,sans-serif;color:var(--ink);background:var(--w);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.12;margin:0;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(30px,3.6vw,48px);max-width:22ch;text-wrap:balance}
+h3{font-size:21px}
+p{margin:0}
+.wrap{width:min(1240px,100% - 48px);margin:0 auto}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;padding:8px}
+.btn{display:inline-flex;align-items:center;gap:12px;background:var(--r);color:#fff;text-decoration:none;font-weight:800;font-size:19px;padding:17px 28px;border:0;border-radius:12px;cursor:pointer;font-family:inherit;transition:background .2s}
+.btn:hover{background:var(--rd)}
+.btn svg{width:22px;height:22px;flex:none}
+/* podwozie: czerwona linia na dwóch kółkach, jak dół ramy w logo */
+.os{display:block;width:120px;height:20px;margin-top:20px;color:var(--r)}
+.dark .os{color:#FF5A5F}
+
+/* nagłówek */
+.top{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.top-in{display:flex;align-items:center;gap:30px;height:var(--head)}
+.logo{display:block;flex:none}
+.logo svg{width:150px;height:auto;display:block}
+.nav{display:flex;gap:26px;margin-left:auto}
+.nav a{text-decoration:none;font-weight:700;font-size:16px;padding:6px 0;border-bottom:3px solid transparent}
+.nav a:hover,.nav a.on{border-color:var(--r)}
+.tel{font-weight:800;text-decoration:none;color:var(--n);font-size:19px;white-space:nowrap;display:flex;align-items:center;gap:8px}
+.tel svg{width:20px;height:20px;color:var(--r)}
+.burger{display:none}
+
+/* pierwszy ekran */
+.hero{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:min(calc(100svh - var(--head)),980px);color:#fff}
+.hero picture{position:absolute;inset:0;z-index:-2}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:60% 35%}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(20,20,58,.9) 0,rgba(20,20,58,.74) 34%,rgba(20,20,58,.18) 58%,rgba(20,20,58,0) 72%),linear-gradient(0deg,rgba(20,20,58,.5) 0,rgba(20,20,58,0) 34%)}
+.hero-in{width:min(1400px,100% - 48px);margin:0 auto;padding:64px 0 76px}
+/* rama busa z logo: pasażer (tekst) w środku */
+.rama{position:relative;max-width:600px;border:3px solid var(--r);border-radius:22px;padding:44px 44px 48px}
+.rama::before{content:"";position:absolute;top:-12px;left:50%;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:var(--r)}
+.rama i{position:absolute;bottom:-17px;width:30px;height:30px;border-radius:50%;background:var(--r)}
+.rama i:first-of-type{left:28px}.rama i:last-of-type{right:28px}
+.hero h1{font-size:clamp(34px,3vw,50px);letter-spacing:-.025em;text-wrap:balance}
+.hero .lead{font-size:clamp(18px,1.35vw,21px);margin-top:20px;max-width:40ch;color:#E6E7F3}
+.hero .cta{margin-top:32px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.hero .mail{font-size:16px;color:#D8DAEC}
+.hero .mail a{color:#fff;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5)}
+
+/* sekcje */
+.sec{padding:clamp(68px,8vw,124px) 0}
+.gray{background:var(--gray)}
+.dark{background:var(--nd);color:#fff}
+.intro{font-size:19px;color:var(--mut);max-width:62ch;margin-top:20px}
+.dark .intro{color:#C9CBE4}
+
+.kogo{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+.kogo>div{border-top:3px solid var(--n);padding-top:26px}
+.kogo h3{display:flex;align-items:flex-start;gap:12px;margin-bottom:12px}
+.kogo p{color:var(--mut);font-size:17px}
+.pas{flex:none;width:12px;height:30px;color:var(--r);margin-top:-4px}
+.lista{list-style:none;padding:0;margin:14px 0 0;color:var(--mut);font-size:17px}
+.lista li{padding:6px 0 6px 22px;position:relative}
+.lista li::before{content:"";position:absolute;left:2px;top:15px;width:8px;height:8px;border-radius:50%;background:var(--r)}
+
+.auta{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px}
+.auto{background:#fff;color:var(--ink);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.auto figure{margin:0;aspect-ratio:4/3;overflow:hidden}
+.auto figure img{width:100%;height:100%;object-fit:cover}
+.auto-in{padding:24px 26px 30px;display:flex;flex-direction:column;gap:12px;flex:1}
+.auto .miejsca{display:flex;gap:10px;flex-wrap:wrap}
+.auto .miejsca span{background:var(--gray);border-radius:8px;padding:6px 12px;font-weight:700;font-size:15px;color:var(--n)}
+.auto .miejsca .w{background:var(--r);color:#fff}
+.auto p{color:var(--mut);font-size:16px}
+
+.cennik{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(36px,6vw,96px);align-items:start}
+.ceny{background:#fff;border-radius:18px;padding:12px 30px 26px;border:1px solid var(--line)}
+.ceny dl{margin:0}
+.ceny .r{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.ceny dt{font-size:17px}
+.ceny dd{margin:0;font-weight:800;font-size:22px;color:var(--n);white-space:nowrap}
+.uwagi{list-style:none;padding:0;margin:18px 0 0;font-size:15.5px;color:var(--mut)}
+.uwagi li{padding:4px 0}
+.cennik .k p{margin-top:18px;color:var(--mut)}
+.cennik .k .btn{margin-top:30px}
+
+.okazje{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px;padding:0;list-style:none}
+.okazje li{border:2px solid var(--n);border-radius:12px;padding:12px 20px;font-weight:700;font-size:18px}
+.dogadamy{margin-top:34px;font-size:21px;font-weight:700;color:var(--n)}
+.head-row{display:flex;align-items:end;justify-content:space-between;gap:20px}
+.arrows{display:flex;gap:10px;flex:none}
+.ar{width:52px;height:52px;border:2px solid var(--n);background:transparent;border-radius:50%;font-size:20px;cursor:pointer;color:var(--n)}
+.ar:hover{background:var(--n);color:#fff}
+.track{list-style:none;margin:40px 0 0;padding:0 max(24px,(100% - 1240px)/2);display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;cursor:grab;scroll-padding-left:max(24px,(100% - 1240px)/2)}
+.track::-webkit-scrollbar{display:none}
+.track.drag{cursor:grabbing;scroll-snap-type:none}
+.track img{user-select:none;-webkit-user-drag:none;pointer-events:none}
+.ph{flex:0 0 clamp(270px,30vw,400px);scroll-snap-align:start}
+.ph img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.ph span{display:block;padding-top:10px;font-weight:700}
+
+.firma{display:grid;grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,96px);align-items:center}
+.firma .txt p{margin-top:18px;color:var(--mut)}
+.trzy{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.trzy li{padding:24px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:4px 14px}
+.trzy li:first-child{border-top:1px solid var(--line)}
+.trzy b{font-size:22px;color:var(--n)}
+.trzy span{grid-column:2;color:var(--mut);font-size:17px}
+.trzy svg{grid-row:1/3;width:14px;height:36px;color:var(--r);margin-top:2px}
+
+.kontakt{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(36px,6vw,96px)}
+.k-txt>p{margin-top:18px;color:var(--mut)}
+.duzy{display:inline-block;margin-top:28px;font-size:clamp(30px,3.4vw,44px);font-weight:800;color:var(--r);text-decoration:none;letter-spacing:-.01em}
+.dane{display:grid;grid-template-columns:110px 1fr;gap:10px 16px;margin:28px 0 0;font-size:17px}
+.dane dt{color:var(--mut)}
+.dane dd{margin:0;font-weight:700}
+.dane a{text-decoration:none;color:var(--n)}
+.form{display:grid;gap:16px;background:var(--gray);padding:clamp(22px,3vw,38px);border-radius:18px}
+.form label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.form input,.form textarea{font:inherit;font-size:17px;font-weight:400;padding:13px 14px;border:1px solid #B8BBCE;background:#fff;border-radius:10px;width:100%}
+.form input:focus,.form textarea:focus{outline:2px solid var(--n);outline-offset:0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form .chk{display:flex;gap:10px;align-items:center;font-weight:600}
+.form .chk input{width:22px;height:22px;accent-color:var(--r)}
+.form .btn{justify-self:start}
+.form-msg{color:var(--n);font-weight:700}
+.mapa{margin-top:clamp(56px,7vw,96px);height:380px;background:var(--gray);display:grid;place-items:center;color:var(--mut)}
+.mapa iframe{width:100%;height:100%;border:0;display:block}
+
+.foot{background:var(--ndd);color:#C9CBE4;padding:56px 0 28px;font-size:15px}
+.foot a{text-decoration:none}
+.foot-in{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px;line-height:1.8}
+.foot b{color:#fff}
+.f-logo svg{width:150px;background:#fff;padding:10px 12px;border-radius:10px;box-sizing:content-box}
+.foot-bot{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-top:40px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15)}
+.foot-bot small{display:block;font-size:13px;opacity:.75;margin-top:4px}
+
+/* pasek kontaktu na telefonie: dopiero po przewinięciu za przyciski hero */
+.pasek{display:none}
+
+@media (max-width:1100px){
+  .nav{gap:18px}.nav a{font-size:15px}
+  .auta{grid-template-columns:1fr 1fr}
+}
+@media (max-width:960px){
+  :root{--head:62px}
+  .burger{display:grid;place-content:center;gap:6px;width:46px;height:46px;background:none;border:0;cursor:pointer;margin-left:2px}
+  .burger span{width:24px;height:2px;background:var(--ink);transition:transform .2s}
+  .burger[aria-expanded=true] span:first-child{transform:translateY(4px) rotate(45deg)}
+  .burger[aria-expanded=true] span:last-child{transform:translateY(-4px) rotate(-45deg)}
+  .tel{margin-left:auto;font-size:17px}
+  .nav{position:fixed;top:var(--head);left:0;right:0;bottom:0;background:#fff;flex-direction:column;gap:0;padding:12px 20px;transform:translateX(100%);transition:transform .25s;margin:0}
+  .nav.open{transform:none}
+  .nav a{font-size:22px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .logo svg{width:118px}
+  .kogo,.cennik,.firma,.kontakt{grid-template-columns:1fr}
+  .foot-in{grid-template-columns:1fr 1fr}
+  .f-logo{grid-column:1/-1}
+}
+@media (max-width:760px){
+  body{font-size:17px}
+  .wrap{width:calc(100% - 32px)}
+  .hero{min-height:calc(100svh - var(--head))}
+  .hero img{object-position:50% 30%}
+  .hero::after{background:linear-gradient(0deg,rgba(20,20,58,.95) 0,rgba(20,20,58,.86) 40%,rgba(20,20,58,.35) 62%,rgba(20,20,58,0) 78%)}
+  .hero-in{width:100%;padding:0 16px 30px}
+  .rama{border:0;padding:0;max-width:none}
+  .rama::before,.rama i{display:none}
+  .hero h1{font-size:clamp(29px,8vw,38px)}
+  .hero .lead{font-size:16.5px;margin-top:14px;line-height:1.5}
+  .hero .cta{margin-top:24px;gap:12px}
+  .hero .btn{width:100%;justify-content:center}
+  .hero .mail{font-size:15px}
+  .auta{grid-template-columns:1fr}
+  .track{padding:0 16px;scroll-padding-left:16px;gap:14px}
+  .ph{flex-basis:80%}
+  .arrows{display:none}
+  .row2{grid-template-columns:1fr}
+  .dane{grid-template-columns:90px 1fr}
+  .foot-bot{flex-direction:column;align-items:flex-start;padding-bottom:76px}
+  .top-in{gap:14px}
+  .tel{font-size:16px;gap:6px}
+  .ceny{padding:6px 18px 20px}
+  .ceny dd{font-size:20px}
+  .pasek{display:grid;grid-template-columns:1.4fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px;transform:translateY(100%);visibility:hidden;transition:transform .3s ease,visibility 0s .3s}
+  .pasek.on{transform:none;visibility:visible;transition:transform .3s ease,visibility 0s}
+  .pasek a{display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;font-weight:800;border-radius:10px;padding:13px 8px;font-size:16px}
+  .pasek .z{background:var(--r);color:#fff}
+  .pasek .m{border:2px solid var(--n);color:var(--n)}
+  .pasek svg{width:19px;height:19px}
+}
+@media (max-height:680px) and (max-width:760px){
+  .hero .lead{font-size:15.5px;margin-top:10px}
+  .hero h1{font-size:28px}
+  .hero .cta{margin-top:24px}
+  .hero .btn{padding:15px 20px;font-size:18px}
+  .hero-in{padding-bottom:22px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+#kontakt{padding-bottom:0}
+.wylinka-badge{display:inline-flex;align-items:center;gap:.4em;color:inherit;text-decoration:none;font-size:.875em;line-height:1;opacity:.85}
+.wylinka-badge:hover,.wylinka-badge:focus-visible{opacity:1}
+.wylinka-badge:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.wylinka-badge svg{width:18px;height:18px;flex:none;overflow:visible}
+.wylinka-badge b{font-weight:600}
+.wylinka-badge .wy-old{opacity:.45;transform-origin:40px 30px;transition:transform .32s cubic-bezier(.3,.7,.4,1),opacity .32s ease-out}
+.wylinka-badge .wy-pod{opacity:0;transition:opacity .2s ease-out .08s}
+.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:translate(9px,7px) rotate(9deg);opacity:0}
+.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:1}
+@media (prefers-reduced-motion:reduce){.wylinka-badge .wy-old,.wylinka-badge .wy-pod{transition:none}.wylinka-badge:hover .wy-old,.wylinka-badge:focus-visible .wy-old{transform:none;opacity:.45}.wylinka-badge:hover .wy-pod,.wylinka-badge:focus-visible .wy-pod{opacity:0}}</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Klaribus - przewóz osób niepełnosprawnych","legalName":"TAXI KLARIBUS DANIEL BRYL","url":"https://klaribus.pl/","telephone":"+48535393939","email":"klaribus@gmail.com","address":{"@type":"PostalAddress","streetAddress":"ul. H. Sienkiewicza","postalCode":"08-430","addressLocality":"Żelchów","addressCountry":"PL"},"areaServed":"Warszawa i okolice","image":"https://klaribus.pl/img/hero-1024.webp","logo":"https://klaribus.pl/favicon.svg"}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 260 104">
+    <rect x="10" y="13" width="240" height="68" rx="11" fill="none" stroke="#D42127" stroke-width="5"/>
+    <circle cx="131" cy="13" r="10" fill="#D42127"/>
+    <circle cx="32" cy="82" r="13" fill="#D42127"/><circle cx="228" cy="82" r="13" fill="#D42127"/>
+    <text x="26" y="67" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="50" letter-spacing="-1.5" fill="#25255B" textLength="96" lengthAdjust="spacingAndGlyphs">Klar</text>
+    <rect x="124" y="30" width="14" height="38" rx="2" fill="#D42127"/>
+    <text x="143" y="67" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="50" letter-spacing="-1.5" fill="#25255B" textLength="88" lengthAdjust="spacingAndGlyphs">bus</text>
+  </symbol>
+  <symbol id="os" viewBox="0 0 120 20"><path d="M10 4 H110" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="18" cy="11" r="7" fill="currentColor"/><circle cx="102" cy="11" r="7" fill="currentColor"/></symbol>
+  <symbol id="pas" viewBox="0 0 12 30"><circle cx="6" cy="5" r="5" fill="currentColor"/><rect x="1" y="12" width="10" height="18" rx="1.5" fill="currentColor"/></symbol>
+  <symbol id="tel" viewBox="0 0 24 24"><path d="M6.6 2.8 9.4 6c.5.6.5 1.4 0 2L8 9.6a12 12 0 0 0 6.4 6.4l1.6-1.4c.6-.5 1.4-.5 2 0l3.2 2.8c.6.5.7 1.4.1 2l-1.6 1.8c-.6.7-1.6 1-2.5.7A18 18 0 0 1 2.1 6.8c-.3-.9 0-1.9.7-2.5L4.6 2.7c.6-.6 1.5-.5 2 .1Z" fill="currentColor"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></symbol>
+</svg>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#top" aria-label="Klaribus - strona główna"><svg role="img" aria-label="Klaribus" viewBox="0 0 260 104"><use href="#logo"/></svg></a>
+    <nav class="nav" id="nav" aria-label="Menu główne">
+      <a href="#uslugi">Kogo wozimy</a>
+      <a href="#auta">Nasze auta</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#okazje">Grupy i okazje</a>
+      <a href="#o-firmie">O firmie</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <a class="tel" href="tel:+48535393939"><svg aria-hidden="true"><use href="#tel"/></svg>535 39 39 39</a>
+    <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="tresc">
+<section class="hero">
+  <picture>
+    <source media="(max-width: 760px)" srcset="img/hero-m-480.webp 480w, img/hero-m-720.webp 720w, img/hero-m-1000.webp 1000w" sizes="100vw" width="1000" height="2000">
+    <img src="img/hero-1600.webp" srcset="img/hero-1024.webp 1024w, img/hero-1600.webp 1600w, img/hero-2400.webp 2400w" sizes="100vw" width="2400" height="1602" alt="Opiekunka z kobietą na wózku inwalidzkim na spacerze w parku" fetchpriority="high">
+  </picture>
+  <div class="hero-in">
+    <div class="rama">
+      <h1>Przewóz osób na wózkach inwalidzkich w&nbsp;Warszawie i&nbsp;okolicach</h1>
+      <p class="lead">Busy z&nbsp;najazdem lub windą hydrauliczną, miejsca na wózki i&nbsp;pomoc przy schodach. Wozimy osoby chore i&nbsp;niepełnosprawne od 2000&nbsp;roku.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+48535393939"><svg aria-hidden="true"><use href="#tel"/></svg>Zadzwoń: 535 39 39 39</a>
+        <span class="mail">albo napisz: <a href="mailto:klaribus@gmail.com">klaribus@gmail.com</a></span>
+      </div>
+      <i></i><i></i>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="uslugi">
+  <div class="wrap">
+    <h2>W środku zawsze jest człowiek</h2>
+    <svg class="os" aria-hidden="true"><use href="#os"/></svg>
+    <p class="intro">Tak wygląda nasze logo: bus na dwóch kołach, a w nim pasażer. Auto i trasę dopasowujemy do osoby, którą wieziemy, a nie odwrotnie.</p>
+    <div class="kogo">
+      <div>
+        <h3><svg class="pas" aria-hidden="true"><use href="#pas"/></svg>Osoby na wózkach inwalidzkich</h3>
+        <p>Wjazd do auta po najeździe albo windą hydrauliczną, bez przesiadania się z wózka.</p>
+        <ul class="lista"><li>miejsca na 2 wózki w jednym aucie</li><li>po wyjęciu siedzeń zakotwiczymy więcej wózków</li><li>klimatyzacja w każdym busie</li></ul>
+      </div>
+      <div>
+        <h3><svg class="pas" aria-hidden="true"><use href="#pas"/></svg>Osoby chore</h3>
+        <p>Przewóz osób chorych na terenie Warszawy i okolic, także w nocy i w święta.</p>
+        <ul class="lista"><li>znoszenie i wnoszenie po schodach</li><li>czekamy na miejscu, gdy trzeba</li><li>kierowca pomaga przy wsiadaniu</li></ul>
+      </div>
+      <div>
+        <h3><svg class="pas" aria-hidden="true"><use href="#pas"/></svg>Grupy do 18 osób</h3>
+        <p>Klienci indywidualni i zorganizowane grupy: dojazdy do pracy, wycieczki, przewozy okazjonalne.</p>
+        <ul class="lista"><li>Ford Transit na 18 miejsc</li><li>dodatkowy bagażnik</li><li>wygodny na długie trasy</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="auta">
+  <div class="wrap">
+    <h2>Nasze auta</h2>
+    <svg class="os" aria-hidden="true"><use href="#os"/></svg>
+    <p class="intro">Każdy bus ma klimatyzację dwustrefową. Dwa są przystosowane do przewozu osób na wózkach inwalidzkich.</p>
+    <div class="auta">
+      <article class="auto">
+        <figure><img src="img/vw-crafter.webp" width="800" height="600" alt="Biały Volkswagen Crafter Klaribus z windą dla wózków" loading="lazy" decoding="async"></figure>
+        <div class="auto-in">
+          <h3>Volkswagen Crafter</h3>
+          <div class="miejsca"><span>8 miejsc</span><span class="w">2 wózki</span><span>winda</span></div>
+          <p>Winda hydrauliczna dla osób na wózkach. Siedzenia można wyjąć, żeby zakotwiczyć więcej wózków inwalidzkich.</p>
+        </div>
+      </article>
+      <article class="auto">
+        <figure><img src="img/vw-lt35.webp" width="800" height="600" alt="Czerwony Volkswagen LT35 Klaribus" loading="lazy" decoding="async"></figure>
+        <div class="auto-in">
+          <h3>Volkswagen LT35</h3>
+          <div class="miejsca"><span>8 miejsc</span><span class="w">2 wózki</span><span>najazd</span></div>
+          <p>Osiem miejsc siedzących i miejsce na dwa wózki inwalidzkie, klimatyzacja dwustrefowa.</p>
+        </div>
+      </article>
+      <article class="auto">
+        <figure><img src="img/ford-transit.webp" width="800" height="600" alt="Srebrny Ford Transit Klaribus na 18 miejsc" loading="lazy" decoding="async"></figure>
+        <div class="auto-in">
+          <h3>Ford Transit</h3>
+          <div class="miejsca"><span>18 miejsc</span><span>bagażnik</span></div>
+          <p>Nawiew dla każdego pasażera i dodatkowy bagażnik. Po zdemontowaniu siedzeń zmieści się osoba na wózku.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec gray" id="cennik">
+  <div class="wrap cennik">
+    <div class="k">
+      <h2>Cennik przewozu osoby chorej lub niepełnosprawnej</h2>
+      <svg class="os" aria-hidden="true"><use href="#os"/></svg>
+      <p>Płacą Państwo za podstawienie busa i przejechane kilometry. Postój i pomoc przy schodach liczymy osobno, tylko gdy są potrzebne.</p>
+      <p>Przy stałych przejazdach i większych zamówieniach cenę ustalamy indywidualnie.</p>
+      <a class="btn" href="tel:+48535393939"><svg aria-hidden="true"><use href="#tel"/></svg>Zapytaj o przejazd</a>
+    </div>
+    <div class="ceny">
+      <dl>
+        <div class="r"><dt>Podstawienie busa przystosowanego dla osoby chorej lub niepełnosprawnej</dt><dd>50 zł</dd></div>
+        <div class="r"><dt>1 km jazdy</dt><dd>3 zł</dd></div>
+        <div class="r"><dt>Rozpoczęta godzina postoju</dt><dd>30 zł</dd></div>
+        <div class="r"><dt>Znoszenie lub wnoszenie osoby, za 1 piętro</dt><dd>30 zł</dd></div>
+      </dl>
+      <ul class="uwagi">
+        <li>Ceny netto, do negocjacji zależnie od zamówienia.</li>
+        <li>W święta i w godzinach 22-6 doliczamy 50%.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="okazje">
+  <div class="wrap">
+    <div class="head-row">
+      <h2>Wozimy też na uroczystości i wyjazdy</h2>
+      <div class="arrows"><button class="ar" data-dir="-1" aria-label="Poprzednie zdjęcie">&#8592;</button><button class="ar" data-dir="1" aria-label="Następne zdjęcie">&#8594;</button></div>
+    </div>
+    <svg class="os" aria-hidden="true"><use href="#os"/></svg>
+    <ul class="okazje">
+      <li>Komunie</li><li>Wesela</li><li>Wieczory panieńskie i kawalerskie</li><li>Dyskoteki</li><li>Wycieczki</li><li>Zawody</li><li>Dojazdy do pracy</li>
+    </ul>
+    <p class="dogadamy">Profesjonalna obsługa i miła atmosfera. Sprawdźcie nas, na pewno się dogadamy.</p>
+  </div>
+  <ul class="track" data-track>
+    <li class="ph"><img src="img/vw-lt35-2.webp" width="800" height="600" alt="Czerwony Volkswagen LT35 Klaribus" loading="lazy" decoding="async"><span>Volkswagen LT35</span></li>
+    <li class="ph"><img src="img/vw-crafter-2.webp" width="800" height="600" alt="Volkswagen Crafter Klaribus" loading="lazy" decoding="async"><span>Volkswagen Crafter</span></li>
+    <li class="ph"><img src="img/ford-transit-2.webp" width="800" height="600" alt="Grafitowy Ford Transit Klaribus" loading="lazy" decoding="async"><span>Ford Transit</span></li>
+    <li class="ph"><img src="img/fiat-ducato.webp" width="800" height="450" alt="Biały Fiat Ducato z numerem Klaribus" loading="lazy" decoding="async"><span>Fiat Ducato</span></li>
+    <li class="ph"><img src="img/fiat-ducato-2.webp" width="800" height="450" alt="Fiat Ducato Klaribus od przodu" loading="lazy" decoding="async"><span>Fiat Ducato</span></li>
+  </ul>
+</section>
+
+<section class="sec gray" id="o-firmie">
+  <div class="wrap firma">
+    <div class="txt">
+      <h2>Od 2000 roku na warszawskich drogach</h2>
+      <svg class="os" aria-hidden="true"><use href="#os"/></svg>
+      <p>Klaribus to prywatna firma Daniela Bryla. Nieprzerwanie od 2000 roku przewozimy osoby chore i z niepełnosprawnością, głównie na wózkach inwalidzkich, po Warszawie i okolicach.</p>
+      <p>Obsługujemy klientów indywidualnych i zorganizowane grupy. Nasze pojazdy mają najazdy lub windy, a największy zabiera 18 osób.</p>
+    </div>
+    <ul class="trzy">
+      <li><svg aria-hidden="true"><use href="#pas"/></svg><b>Bezpieczeństwo</b><span>Wózek wjeżdża po najeździe lub windą i jest zakotwiczony na czas jazdy.</span></li>
+      <li><svg aria-hidden="true"><use href="#pas"/></svg><b>Punktualność</b><span>Podstawiamy bus pod wskazany adres na umówioną godzinę.</span></li>
+      <li><svg aria-hidden="true"><use href="#pas"/></svg><b>Profesjonalizm</b><span>Ponad 25 lat doświadczenia w przewozie osób niepełnosprawnych.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="kontakt">
+  <div class="wrap kontakt">
+    <div class="k-txt">
+      <h2>Zamów przejazd</h2>
+      <svg class="os" aria-hidden="true"><use href="#os"/></svg>
+      <p>Najszybciej telefonicznie. Powiedz, skąd i dokąd jedziemy, kiedy i czy pasażer jedzie na wózku.</p>
+      <a class="duzy" href="tel:+48535393939">535 39 39 39</a>
+      <dl class="dane">
+        <dt>E-mail</dt><dd><a href="mailto:klaribus@gmail.com">klaribus@gmail.com</a></dd>
+        <dt>Firma</dt><dd>TAXI KLARIBUS DANIEL BRYL</dd>
+        <dt>Adres</dt><dd>ul. H. Sienkiewicza, 08-430 Żelchów</dd>
+        <dt>Obszar</dt><dd>Warszawa i okolice</dd>
+      </dl>
+    </div>
+    <form class="form" id="form" novalidate>
+      <div class="row2">
+        <label>Imię i nazwisko<input name="n" autocomplete="name"></label>
+        <label>Telefon<input name="t" type="tel" autocomplete="tel"></label>
+      </div>
+      <div class="row2">
+        <label>Skąd<input name="z" placeholder="adres odbioru"></label>
+        <label>Dokąd<input name="d" placeholder="adres docelowy"></label>
+      </div>
+      <label>Data i godzina<input name="g" placeholder="np. 12 grudnia, 9:30"></label>
+      <label class="chk"><input type="checkbox" name="w">Pasażer jedzie na wózku inwalidzkim</label>
+      <label class="chk"><input type="checkbox" name="s">Potrzebna pomoc przy schodach</label>
+      <label>Uwagi<textarea name="m" rows="3"></textarea></label>
+      <button class="btn" type="submit">Wyślij zapytanie</button>
+      <p class="form-msg" id="form-msg" hidden>To podgląd strony, formularz zacznie działać na docelowej wersji.</p>
+    </form>
+  </div>
+  <div class="mapa" id="mapa" data-src="https://maps.google.com/maps?q=Sienkiewicza%2C%2008-430%20%C5%BBelch%C3%B3w&amp;z=13&amp;output=embed"><span>Mapa: Żelchów, ul. H. Sienkiewicza</span></div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="f-logo"><svg role="img" aria-label="Klaribus" viewBox="0 0 260 104"><use href="#logo"/></svg></div>
+    <div><b>TAXI KLARIBUS DANIEL BRYL</b><br>ul. H. Sienkiewicza<br>08-430 Żelchów</div>
+    <div><a href="tel:+48535393939">535 39 39 39</a><br><a href="mailto:klaribus@gmail.com">klaribus@gmail.com</a><br>NIP 113 231 11 57</div>
+  </div>
+  <div class="wrap foot-bot"><span>&copy; 2026 Klaribus. Wszystkie prawa zastrzeżone.<small>Zdjęcie na pierwszym ekranie poglądowe (Unsplash).</small></span><a class="wylinka-badge" href="https://wylinka.pl/?utm_source=klaribus.pl&amp;utm_medium=stopka&amp;utm_campaign=wykonanie" rel="noopener" title="Strona wykonana przez Wylinka"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false" fill="currentColor"><path d="M9.8 22.8l-1.2-7.9 2.2-3.7 15.5 4.6-.5 1.5-7.2 5.5 4.7 15.6 5-15.6 7 0 4.1 12.7-4.2-.9-2.6 1.8-.8-2.2-5.3 15.6-4.3 0 .4 .2-2.1 2.8-1.3-1.1 1.1-1.4-3.1 .2-.1-1.7 2.2-.1-5.7-16.5-4.8 .6-.8 3.1 0 .5-.3 .5 .8 2.2-1.6 .5-.4-1.3-.8 1.6-1.5-.8 .8-1.6-1.4 .6-.6-1.6 2.3-.8 .2-.4 1.3-4.8 5.9-.8-2.4-6.9zM15.2 13.7l-.1-.4-.4 .8-.1 .8 .1 1 .1 .4 .3 .7 .3-.9 .1-.7 0-.8z"/><path class="wy-pod" d="M37.1 49.8l-4.5-13.3 2.6-1.8 4.2 .9 .9 2.8 3-9.7 0-.5 .1-.8 3.2-8.4 .5-1 .6-1 .9-1.1 1.3-1 1.1-.7 1.4-.5 1.4-.3 .7 0 .9 0 1.2 .3 1.4 .6 .8 .5 .7 .7 .6 .7 .5 .9 .3 .9 .1 .9 0 .8-.2 .9-.5 .9-.5 .6-.7 .5-.7 .3-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.6-.1-.6-.3-.7-.4-.5-.4-.4-.5-.3-.6-.3-.7 0-.7 .1-.6 .1-.5 .4-.5 .5-.3 .5-.2 .7-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1-2.1-2.8 .4-.2z"/><path class="wy-old" d="M40.8 50l.4-.2-4.1 0-4.2-12.5 2.5-1.7 4.3 .9 .6 1.9 .6-1.6 0-.3 2.4-7.8 0-.5 .1-.8 3.2-8.4 .4-.8 .6-.9 .9-1.2 .9-.9 1.3-.8 1.4-.6 1.2-.3 1.4-.1 1.3 .1 .6 .2 .8 .3 1.1 .6 .9 .7 .7 .9 .5 .9 .3 .9 .1 1.1-.1 .9-.3 .9-.4 .7-.6 .7-.6 .4-.6 .2-.1-.1 0-.1 .5-.5 .3-.7 .2-.5 0-.5-.1-.6-.2-.6-.3-.5-.4-.5-.5-.3-.6-.3-.7-.1-.6 0-.6 .1-.6 .3-.6 .5-.3 .4-.2 .5-.1 .5-.1 1.5-1.4 5.1-.8 3.3-.3 .7-.5 .7-6 17.5 1.9 .1-.1 1.7-3.1-.2 1.1 1.4-1.3 1.1zM49.6 17.1l.6 1.7-1.5 1.9 .4 .4 1.8-2.1-.7-2.1zM48.1 28.3l.5 1.8-1.7 1.8 .4 .4 1.9-2-.6-2.2zM37.9 41.7l1.7-1.5-.4-.4-1.7 1.4zM42.6 38.7l-1.5 2.8 1.1 2-1.3 2.6 .5 .2 1.5-2.8-1.1-2 1.4-2.5z"/></svg><span>wykonanie: <b>Wylinka</b></span></a></div>
+</footer>
+<nav class="pasek" aria-label="Szybki kontakt">
+  <a class="z" href="tel:+48535393939"><svg aria-hidden="true"><use href="#tel"/></svg>Zadzwoń</a>
+  <a class="m" href="mailto:klaribus@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>E-mail</a>
+</nav>
+<script src="app.js" defer></script>
+</body>
+</html>
